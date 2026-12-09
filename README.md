@@ -28,8 +28,8 @@ Everything currently marked **TBA / placeholder** has not been officially announ
 1. Set `REGISTER_URL`, `EVENT_DATE`, `EMAIL` and the Instagram / LinkedIn links.
 2. Replace placeholder tracks, timeline dates, prizes, FAQs and contacts.
 3. Add sponsor logos: put images in `assets/` and replace the "Logo placeholder" boxes (see `SPONSORS` in `config.js` and the sponsors block in `script.js`).
-4. Replace gallery photos by overwriting `assets/event1.webp` to `event3.webp`, or add more `<img>` tags in the Gallery section of `index.html`.
-5. If you have transparent official logo files, overwrite `assets/wordmark.webp` and `assets/mark.webp` (keep the same names).
+4. Replace gallery photos by overwriting `assets/event1.jpg` to `event3.jpg`, or add more `<img>` tags in the Gallery section of `index.html`.
+5. If you have transparent official logo files, overwrite `assets/wordmark.png` and `assets/mark.png` (keep the same names).
 
 ## Notes
 - The contact form opens the visitor's email app addressed to `EMAIL` (no backend). Connect a form service such as Formspree if you want direct submissions.
