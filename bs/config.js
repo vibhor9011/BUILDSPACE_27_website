@@ -6,7 +6,7 @@ const CONFIG = {
   EMAIL: "buildspace@example.com",           // placeholder
   SOCIAL: { instagram: "https://www.instagram.com/", linkedin: "https://www.linkedin.com/" }, // placeholders
   CONTACTS: [{ name: "Organiser Name", role: "Lead Organiser", phone: "+91 00000 00000" },
-             { name: "Organiser Name", role: "Operations", phone: "+91 00000 00000" }],
+  { name: "Organiser Name", role: "Operations", phone: "+91 00000 00000" }],
   TRACKS: [ // placeholders: replace with officially announced tracks
     { name: "Track One", desc: "Description to be announced.", shape: "cube" },
     { name: "Track Two", desc: "Description to be announced.", shape: "prism" },
@@ -33,7 +33,7 @@ const CONFIG = {
     ["Will there be certificates?", "Certificate details to be announced. [Placeholder]"],
     ["Rules and regulations", "Official rules will be published here. [Placeholder]"]],
   EVENTS: [ // BUILDSPACE-related activities; dates are placeholders
-    { id: "kickoff", name: "BUILDSPACE '27 Kickoff", date: null, venue: "Venue TBA", cat: "Announcement", img: "assets/event1.webp", desc: "Placeholder: reveal of tracks, rules and schedule." },
-    { id: "workshops", name: "Pre-Hackathon Workshops", date: null, venue: "Venue TBA", cat: "Workshop", img: "assets/event2.webp", desc: "Placeholder: skill-building sessions ahead of the hackathon." },
-    { id: "hackathon", name: "BUILDSPACE '27 Hackathon", date: null, venue: "Venue TBA", cat: "Hackathon", img: "assets/event3.webp", desc: "Placeholder: the main build event." }]
+    { id: "kickoff", name: "BUILDSPACE '27 Kickoff", date: null, venue: "Venue TBA", cat: "Announcement", img: "assets/1.png", desc: "Placeholder: reveal of tracks, rules and schedule." },
+    { id: "workshops", name: "Pre-Hackathon Workshops", date: null, venue: "Venue TBA", cat: "Workshop", img: "assets/2.png", desc: "Placeholder: skill-building sessions ahead of the hackathon." },
+    { id: "hackathon", name: "BUILDSPACE '27 Hackathon", date: null, venue: "Venue TBA", cat: "Hackathon", img: "assets/3.png", desc: "Placeholder: the main build event." }]
 };
